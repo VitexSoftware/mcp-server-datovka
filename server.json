@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vitexsoftware/mcp-server-datovka",
+  "title": "Datovka MCP Server",
+  "description": "Read and send messages through the Czech ISDS Data Box system (Datovka).",
+  "version": "0.3.0",
+  "repository": {
+    "url": "https://github.com/VitexSoftware/mcp-server-datovka",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-server-datovka",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "cz.vitexsoftware.mcp": {
+        "uuid": "70ae720d-ea50-40a4-b1d1-6d2710f0bb68",
+        "author": {
+          "name": "Vítězslav Dvořák",
+          "url": "https://github.com/VitexSoftware"
+        },
+        "tools": [],
+        "topics": [
+          "data-box",
+          "secure-messaging",
+          "government-services"
+        ]
+      }
+    }
+  }
+}
